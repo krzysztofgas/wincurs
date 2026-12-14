@@ -1,0 +1,4 @@
+[Icon Theme]
+Name=wincurs
+Comment=Windows 10 default cursors
+Inherits=Adwaita
